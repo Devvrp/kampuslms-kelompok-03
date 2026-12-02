@@ -1,33 +1,53 @@
-<x-layout title="Halaman Tidak Ditemukan">
-
-    <div class="flex min-h-[60vh] items-center justify-center">
-
-        <div class="max-w-md text-center">
-
-            <p class="text-7xl font-bold tracking-tight text-slate-900">
-                404
-            </p>
-
-            <h1 class="mt-4 text-2xl font-bold text-slate-900">
-                Halaman Tidak Ditemukan
-            </h1>
-
-            <p class="mt-2 text-sm leading-6 text-slate-500">
-                Halaman yang Anda cari tidak tersedia atau mungkin
-                sudah dipindahkan.
-            </p>
-
-            <div class="mt-6">
-                <a
-                    href="{{ route('dashboard') }}"
-                    class="inline-flex rounded-lg bg-slate-900 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-slate-800"
-                >
-                    Kembali ke Dashboard
-                </a>
-            </div>
-
-        </div>
-
-    </div>
-
-</x-layout>
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Halaman Tidak Ditemukan - KampusLMS</title>
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            min-height: 100vh;
+            margin: 0;
+            padding: 24px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #f1f5f9;
+            color: #1e293b;
+            font-family: Arial, sans-serif;
+        }
+        .card {
+            width: 100%;
+            max-width: 440px;
+            padding: 40px 32px;
+            border-radius: 16px;
+            background: white;
+            text-align: center;
+            box-shadow: 0 2px 8px rgba(15, 23, 42, 0.08);
+        }
+        .code { margin: 0 0 16px; font-size: 64px; font-weight: 700; }
+        h1 { margin: 0 0 12px; font-size: 24px; }
+        p { margin: 0 0 24px; color: #64748b; line-height: 1.6; }
+        a {
+            display: inline-block;
+            padding: 11px 20px;
+            border-radius: 8px;
+            background: #0f172a;
+            color: white;
+            font-size: 14px;
+            font-weight: 600;
+            text-decoration: none;
+        }
+        a:hover { background: #334155; }
+    </style>
+</head>
+<body>
+    <main class="card">
+        <p class="code">404</p>
+        <h1>Halaman Tidak Ditemukan</h1>
+        <p>Halaman yang Anda cari tidak tersedia atau mungkin sudah dipindahkan.</p>
+        <a href="{{ route('dashboard') }}">Kembali ke Beranda</a>
+    </main>
+</body>
+</html>

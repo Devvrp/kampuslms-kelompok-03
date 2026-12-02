@@ -104,7 +104,7 @@ class GradeSubmissionForm extends Component
 
         session()->flash(
             'success',
-            'Nilai dan umpan balik berhasil disimpan.'
+            'Nilai dan feedback berhasil disimpan.'
         );
     }
 

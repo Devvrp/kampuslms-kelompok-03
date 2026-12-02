@@ -40,8 +40,8 @@ class FeedbackTemplateManager extends Component
         ], [
             'title.required' => 'Judul template wajib diisi.',
             'title.max' => 'Judul maksimal 100 karakter.',
-            'content.required' => 'Isi umpan balik wajib diisi.',
-            'content.max' => 'Isi umpan balik maksimal 5.000 karakter.',
+            'content.required' => 'Isi feedback wajib diisi.',
+            'content.max' => 'Isi feedback maksimal 5.000 karakter.',
         ]);
 
         if ($this->editingId !== null) {
@@ -53,7 +53,7 @@ class FeedbackTemplateManager extends Component
 
             session()->flash(
                 'success',
-                'Template umpan balik berhasil diperbarui.'
+                'Template Feedback berhasil diperbarui.'
             );
         } else {
             FeedbackTemplate::create([
@@ -63,7 +63,7 @@ class FeedbackTemplateManager extends Component
 
             session()->flash(
                 'success',
-                'Template umpan balik berhasil ditambahkan.'
+                'Template Feedback berhasil ditambahkan.'
             );
         }
 
@@ -110,7 +110,7 @@ class FeedbackTemplateManager extends Component
 
         session()->flash(
             'success',
-            'Template umpan balik berhasil dihapus.'
+            'Template Feedback berhasil dihapus.'
         );
     }
 

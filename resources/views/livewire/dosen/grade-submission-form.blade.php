@@ -5,7 +5,7 @@
         </h2>
 
         <p class="mt-1 text-sm text-slate-500">
-            Berikan nilai dan umpan balik untuk submission mahasiswa.
+            Berikan nilai dan feedback untuk submission mahasiswa.
         </p>
     </div>
 
@@ -44,7 +44,7 @@
         <div>
             <label for="feedback-template"
                    class="mb-1 block text-sm font-medium text-slate-700">
-                Gunakan Template Umpan Balik
+                Gunakan Template Feedback
             </label>
 
             <select
@@ -73,14 +73,14 @@
         <div>
             <label for="grade-feedback"
                    class="mb-1 block text-sm font-medium text-slate-700">
-                Umpan Balik
+                Feedback
             </label>
 
             <textarea
                 id="grade-feedback"
                 wire:model="feedback"
                 rows="5"
-                placeholder="Tulis umpan balik untuk mahasiswa..."
+                placeholder="Tulis feedback untuk mahasiswa..."
                 class="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-100"
             ></textarea>
 

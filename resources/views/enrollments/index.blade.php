@@ -159,7 +159,7 @@
 
                                 <td class="p-3">
                                     {{ $student->pivot->enrolled_at
-                                        ? \Illuminate\Support\Carbon::parse($student->pivot->enrolled_at)->format('d-m-Y H:i')
+                                        ? \Illuminate\Support\Carbon::parse($student->pivot->enrolled_at)->format('d/m/Y H:i')
                                         : '-' }}
                                 </td>
 

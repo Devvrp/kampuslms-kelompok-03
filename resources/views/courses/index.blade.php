@@ -139,6 +139,18 @@
                             </th>
 
                             <th class="px-6 py-4 font-semibold text-slate-700">
+                                Mahasiswa
+                            </th>
+
+                            <th class="px-6 py-4 font-semibold text-slate-700">
+                                Materi
+                            </th>
+
+                            <th class="px-6 py-4 font-semibold text-slate-700">
+                                Tugas
+                            </th>
+
+                            <th class="px-6 py-4 font-semibold text-slate-700">
                                 Dosen
                             </th>
 
@@ -168,6 +180,18 @@
 
                                 <td class="whitespace-nowrap px-6 py-4 text-slate-700">
                                     {{ $course->sks }}
+                                </td>
+
+                                <td class="whitespace-nowrap px-6 py-4 text-slate-700">
+                                    {{ $course->students_count }}
+                                </td>
+
+                                <td class="whitespace-nowrap px-6 py-4 text-slate-700">
+                                    {{ $course->materials_count }}
+                                </td>
+
+                                <td class="whitespace-nowrap px-6 py-4 text-slate-700">
+                                    {{ $course->assignments_count }}
                                 </td>
 
                                 <td class="px-6 py-4 text-slate-700">
@@ -242,7 +266,7 @@
 
                             <tr>
                                 <td
-                                    colspan="6"
+                                    colspan="9"
                                     class="px-6 py-12 text-center"
                                 >
                                     <p class="font-medium text-slate-700">

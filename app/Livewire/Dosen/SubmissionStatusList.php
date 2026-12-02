@@ -79,22 +79,25 @@ class SubmissionStatusList extends Component
                 'users.email',
             ])
             ->with([
-                'submissions' => function ($query) use ($assignment) {
-                    $query
-                        ->select([
-                            'id',
-                            'assignment_id',
-                            'user_id',
-                            'original_name',
-                            'file_size',
-                            'submitted_at',
-                            'is_late',
-                        ])
-                        ->where('assignment_id', $assignment->id)
-                        ->with('grade:id,submission_id,score')
-                        ->orderByDesc('submitted_at');
-                },
-            ]);
+    'submissions' => function ($query) use ($assignment) {
+        $query
+            ->select([
+                'id',
+                'assignment_id',
+                'user_id',
+                'original_name',
+                'file_size',
+                'submitted_at',
+                'is_late',
+            ])
+            ->where('assignment_id', $assignment->id)
+            ->with([
+                'grade:id,submission_id,score',
+                'assignment.course',
+            ])
+            ->orderByDesc('submitted_at');
+    },
+]);
 
         // Pencarian berdasarkan nama atau email.
         $search = trim($this->search);

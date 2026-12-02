@@ -21,6 +21,7 @@ class MaterialController extends Controller
         Gate::authorize('viewAny', [Material::class, $course]);
 
         $materials = $course->materials()
+            ->with('course')
             ->latest()
             ->paginate(15)
             ->withQueryString();

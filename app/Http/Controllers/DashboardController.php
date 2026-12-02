@@ -2,6 +2,8 @@
 
 namespace App\Http\Controllers;
 
+use App\Models\Course;
+use App\Models\User;
 use App\Models\Assignment;
 use App\Models\Submission;
 use App\Services\DashboardCacheService;
@@ -17,6 +19,18 @@ class DashboardController extends Controller
         DashboardCacheService $dashboardCache
     ) {
         $user = $request->user();
+
+        // Dashboard khusus admin.
+if ($user->role === 'admin') {
+    $dashboardData = [
+        'totalStudents' => User::where('role', 'mahasiswa')->count(),
+        'totalUsers' => User::count(),
+        'totalCourses' => Course::count(),
+        'totalLecturers' => User::where('role', 'dosen')->count(),
+    ];
+
+    return view('welcome', $dashboardData);
+}
 
         // Dashboard khusus dosen.
         if ($user->role === 'dosen') {

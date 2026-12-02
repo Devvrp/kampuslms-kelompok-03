@@ -22,7 +22,7 @@
 
             <p>
                 Waktu pengumpulan:
-                {{ $existingSubmission->submitted_at?->format('d/m/Y H:i')
+                {{ $existingSubmission->submitted_at?->format('d/m/Y H:i') }}
             </p>
 
             <p>

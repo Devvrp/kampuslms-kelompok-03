@@ -246,7 +246,7 @@
                                         </p>
 
                                         <p class="text-xs text-slate-500">
-                                            Batas pengumpulan:
+                                            Deadline:
                                             {{ $assignment->due_at->format('d/m/Y H:i') }}
                                         </p>
                                     </div>

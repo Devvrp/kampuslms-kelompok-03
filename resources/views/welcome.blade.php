@@ -28,6 +28,39 @@
 
                 @if (auth()->user()->role === 'admin')
 
+                {{-- Ringkasan dashboard admin --}}
+<div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4 md:col-span-2">
+
+    <div class="rounded-xl border border-slate-200 bg-white p-5 shadow-sm">
+        <p class="text-sm text-slate-500">Total Mahasiswa</p>
+        <p class="mt-2 text-2xl font-bold text-slate-900">
+            {{ $totalStudents ?? 0 }}
+        </p>
+    </div>
+
+    <div class="rounded-xl border border-slate-200 bg-white p-5 shadow-sm">
+        <p class="text-sm text-slate-500">Total Pengguna</p>
+        <p class="mt-2 text-2xl font-bold text-slate-900">
+            {{ $totalUsers ?? 0 }}
+        </p>
+    </div>
+
+    <div class="rounded-xl border border-slate-200 bg-white p-5 shadow-sm">
+        <p class="text-sm text-slate-500">Total Mata Kuliah</p>
+        <p class="mt-2 text-2xl font-bold text-slate-900">
+            {{ $totalCourses ?? 0 }}
+        </p>
+    </div>
+
+    <div class="rounded-xl border border-slate-200 bg-white p-5 shadow-sm">
+        <p class="text-sm text-slate-500">Total Dosen</p>
+        <p class="mt-2 text-2xl font-bold text-slate-900">
+            {{ $totalLecturers ?? 0 }}
+        </p>
+    </div>
+
+</div>
+
                     <div class="rounded-xl border border-slate-200 bg-white p-6 shadow-sm">
                         <h2 class="text-lg font-semibold text-slate-900">
                             Mata Kuliah

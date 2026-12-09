@@ -311,10 +311,10 @@ Isi bagian ringkasan, alasan perubahan, langkah pengujian, dampak, dan checklist
 
 ## Anggota kelompok
 
-| No. | Nama | NIM | Tanggung jawab utama |
+| No. | Nama | NIM | Tanggung jawab utama (berdasarkan `git shortlog`) |
 |---:|---|---|---|
-| 1 | Devin Raditya Pratama | 10241021 | Ketua kelompok, koordinasi pengerjaan, pengumpulan dan penyerahan tugas, integrasi kode, pemeriksaan kualitas, serta backup pekerjaan yang belum selesai. |
-| 2 | Fariz Daffa Abbiyu Rahmatullah | 10241029 | Pengelolaan mata kuliah, termasuk CRUD, pencarian, filter, dan paginasi. |
-| 3 | Fabyo Nathanael Suoth | 10241027 | Pengelolaan materi pembelajaran dan tugas, termasuk CRUD dan validasi data. |
-| 4 | Eagan Ferdian | 10241025 | Pengelolaan nilai dan rekap nilai serta pengujian fitur terkait. |
-| 5 | Dewi Bulan Purnama | 10241023 | Pengelolaan pengguna, termasuk CRUD pengguna, pencarian, dan filter. |
+| 1 | Devin Raditya Pratama | 10241021 | Ketua kelompok, integrasi PR, setup CI/CD GitHub Actions, migrasi & model inti, REST API, Livewire grading & feedback bank, resubmission tugas, audit keamanan & regression tests, caching dashboard, serta perbaikan deployment Railway. |
+| 2 | Fariz Daffa Abbiyu Rahmatullah | 10241029 | Layout/navbar & halaman 404, migrasi & model akademik, form mata kuliah, role middleware & custom 403, policy mata kuliah & materi, status submission dosen & lifecycle berkas, optimisasi query tugas & `performa.md`, perbaikan reset password & `debugging.md`, `deployment.md`, serta pengujian Week 15. |
+| 3 | Fabyo Nathanael Suoth | 10241027 | Factory & seeder data akademik, global flash messages, route model binding & nested routes, upload/download materi & tugas, update notifikasi & enrollment submissions, optimisasi submissions & student dashboard, serta feature tests (user security, enrollment, materi, submission). |
+| 4 | Eagan Ferdian | 10241025 | CRUD penuh mata kuliah beserta pencarian/filter/paginasi, pengecekan kepemilikan mata kuliah, scaffolding Sanctum API, pengamanan materi/tugas & download submission, implementasi notifikasi M3, optimisasi eager loading & `withCount` mata kuliah, serta setup `Dockerfile`, `nginx.conf`, dan `.dockerignore`. |
+| 5 | Dewi Bulan Purnama | 10241023 | CRUD penuh pengguna beserta pencarian/filter/paginasi, serta pengujian integrasi akses, matriks IDOR, regresi API Week 6, dan verifikasi demo UTS. |

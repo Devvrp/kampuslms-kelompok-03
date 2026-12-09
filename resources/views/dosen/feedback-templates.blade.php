@@ -1,4 +1,4 @@
-<x-layout title="Bank Umpan Balik Dosen">
+<x-layout title="Bank Feedback Dosen">
     <div class="mx-auto max-w-5xl space-y-6">
 
         <div>
@@ -7,7 +7,7 @@
             </p>
 
             <h1 class="mt-1 text-2xl font-bold text-slate-800">
-                Bank Umpan Balik Dosen
+                Bank Feedback Dosen
             </h1>
 
             <p class="mt-2 text-sm text-slate-600">

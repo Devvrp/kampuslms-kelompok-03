@@ -4,7 +4,7 @@
     <section class="rounded-xl border border-slate-200 bg-white p-6">
         <div class="mb-5">
             <h2 class="text-lg font-semibold text-slate-800">
-                {{ $editingId !== null ? 'Edit Template Umpan Balik' : 'Tambah Template Umpan Balik' }}
+                {{ $editingId !== null ? 'Edit Template Feedback' : 'Tambah Template Feedback' }}
             </h2>
 
             <p class="mt-1 text-sm text-slate-500">
@@ -39,7 +39,7 @@
             <div>
                 <label for="feedback-content"
                        class="mb-1 block text-sm font-medium text-slate-700">
-                    Isi Umpan Balik
+                    Isi Feedback
                 </label>
 
                 <textarea
@@ -103,7 +103,7 @@
         @if ($templates->isEmpty())
             <div class="rounded-xl border border-dashed border-slate-300 bg-white p-8 text-center">
                 <h3 class="font-medium text-slate-700">
-                    Belum ada template umpan balik
+                    Belum ada template Feedback
                 </h3>
 
                 <p class="mt-2 text-sm text-slate-500">
